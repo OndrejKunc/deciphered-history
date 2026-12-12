@@ -2,7 +2,7 @@
 
 [Česky](README.cs.md) · [Reproduce the results](#reproduce-the-results) · [Original publications](#original-publications)
 
-This repository documents AI-assisted work on historical ciphers from 1814 to 1944. Each project includes source references, transcriptions, full or partial decipherments, a description of the method and code for verifying the results. Uncertain readings are marked.
+This repository documents AI-assisted work on historical ciphers. Each project includes source references, transcriptions, full or partial decipherments, a description of the method and code for verifying the results. Uncertain readings are marked.
 
 ## Telegram 91 · Bratislava, 16 December 1944
 
