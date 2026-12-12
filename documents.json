@@ -1,0 +1,54 @@
+{
+  "353": {
+    "name": "MZV message No. 80120/1944",
+    "date": "1944-03-03",
+    "sender": "Tuka",
+    "recipient": "Slowakische Gesandtschaft Berlin",
+    "status": "Solved",
+    "heading": "1275",
+    "groups": "ndmar ujije xpzom cnkpv tkecm aehrs uiugt zaeno nyvto stoti alesu svict konyo actol asasd irnlp mpoko yacos ulaon vairo ohvej vikcn klhbf yenki rscyl rbcan asdlo hussk aeetp pvkao eepex obkts xjaap knvmk vonka ihece xacxa zoeai ulvhe ebdro iikoo eetao poeed vyyfi pvsvf ssarf sovry tsvet stvom panod eaono eolel ixkle amkja styhz",
+    "sheet": {
+      "url": "https://api.hcportal.eu/media/984/94071655400392.jpg",
+      "sha256": "1db07b4f98e0a2cf98ea88362a39fde4af383733b124157526d263d940457829"
+    },
+    "draft": {
+      "url": "https://api.hcportal.eu/media/985/conversions/12951655400393-large.jpg",
+      "sha256": "3f08a1260a622fad0678d7a88614e4812772c5da6e655333f37a6b2f8babd75f"
+    },
+    "reference": "upravujemtelegrafickybelajaabypostupovaltakakonemeckevyslanectvoakbynastaladohodafinskosovjetskaanemeckevyslanectvobynasledkomtohoopustilohelsinkixvpripadetakehopreruseniaslovenskofinskychstykovpoziadajsvedovoprevzatieochranyslovenskychzaujmovvofinskuxsmeochotnikreciprocite"
+  },
+  "458": {
+    "name": "MZV message No. 80363/1944",
+    "date": "1944-11-11",
+    "sender": "Polyak",
+    "recipient": "Slowakische Gesandtschaft Radensleben Neuruppin",
+    "status": "Solved",
+    "heading": "1215",
+    "groups": "naotp rrnte taalt heavm jbujo podue sjvau thnse kaote ieoim xpzom oztdi attjt ailur dhook nnokt cpyai npozo nunea eiset cnapa pertg elsra tidom risua yiede padji vasrv oxaeu xkesv nkpxn xslkb ebiut zylbu eorov ieael pxzvr tizss vteri nupur lrets didvt naktr",
+    "sheet": {
+      "url": "https://api.hcportal.eu/media/1274/73351655400838.jpg",
+      "sha256": "3c0249d59edba16be854a3170e9c416e856a430aec5db770abbe91b0ade5ee7d"
+    },
+    "draft": {
+      "url": "https://api.hcportal.eu/media/1275/conversions/43431655400840-large.jpg",
+      "sha256": "41500b7dbe9657615c9ad50d235986c9179c421dd075d49c890ed224f1ec3fc0"
+    }
+  },
+  "471": {
+    "name": "MZV message No. 91/1944",
+    "date": "1944-12-16",
+    "sender": "Galvánek",
+    "recipient": "MZV Bratislava",
+    "status": "Not solved",
+    "heading": "1225",
+    "groups": "bmelv yvdav mnmuo azmon xdasv ciabe vpcob litna kjdrr rnels noojp mz?ns voike zedea nttov krpka tlabb hoize ovllx oekie pctre tcrom opini eyodc aytok envoi aecvn aaoko aiiyr jueex moard daeea ptien etclo knaiv naver vkuta mevrv teenn zoslz drlea azsiz calae npveu rluiy",
+    "sheet": {
+      "url": "https://api.hcportal.eu/media/1313/75731655400902.jpg",
+      "sha256": "0237439405b525d5351233cf5bd70ed1c06a3d87fa0e9479377d1420e77738ca"
+    },
+    "initial_groups": "bmelv yvdav mnmuo azmon xdasv ciabe vpcob litna kjdrr rnels noojp mzyvs voike zedea nttov krpka tlabb hoize ovllx oekie pctre tcrom opini eyodc aytok envoi aecvv aaoko aiiyr jueex moard daeea ptien etclo knaiv naver vkuta mevrv teenn zoslz drlea azsiz calae npveu rluiy",
+    "address": "ZAHRANICIE PREDSEDOVI VLADY BRATISLAVA=",
+    "service": "1584 NEURPPIN 884 52 15 1215",
+    "signature": "GALVANEK 91"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": 471,
+  "name": "MZV message No. 91/1944",
+  "description": "<p><strong>MZV (Ministry of Foreign Affairs) </strong> message <em>91 </em> from <em>1944 </em> sent to Bratislava. <br>Original document title: \"Nerozlúštiteľný telegram -opakovať\". <br>Note: Telegram contains an indecipherable cryptogram. </p> ",
+  "date": "1944-12-16T00:00:00.000000Z",
+  "recipient": {
+    "id": 36,
+    "name": "MZV Bratislava"
+  },
+  "sender": {
+    "id": 76,
+    "name": "Galvánek"
+  },
+  "solution": {
+    "id": 1,
+    "name": "Not solved"
+  },
+  "folder": {
+    "id": 7,
+    "name": "box n. 42",
+    "fond_id": 4,
+    "fond": {
+      "id": 4,
+      "name": "MZV",
+      "archive_id": 2,
+      "archive": {
+        "id": 2,
+        "name": "Slovak National Archive in Bratislava"
+      }
+    }
+  },
+  "tags": [
+    {
+      "id": 5,
+      "name": "World War II",
+      "type": "cryptogram"
+    },
+    {
+      "id": 13,
+      "name": "Slovakia",
+      "type": "cryptogram"
+    },
+    {
+      "id": 14,
+      "name": "Diplomacy",
+      "type": "cryptogram"
+    },
+    {
+      "id": 15,
+      "name": "Unsolvable",
+      "type": "cryptogram"
+    }
+  ],
+  "datagroups": [
+    {
+      "id": 898,
+      "description": "Cryptogram",
+      "data": [
+        {
+          "id": 1078,
+          "title": "Cryptogram image",
+          "type": "image",
+          "image": {
+            "thumb": "https://api.hcportal.eu/media/1313/conversions/75731655400902-thumb.jpg",
+            "big": "https://api.hcportal.eu/media/1313/conversions/75731655400902-big.jpg",
+            "large": "https://api.hcportal.eu/media/1313/conversions/75731655400902-large.jpg",
+            "original": "https://api.hcportal.eu/media/1313/75731655400902.jpg"
+          }
+        }
+      ]
+    }
+  ],
+  "updated_at": "2025-11-20 09:25:39"
+}

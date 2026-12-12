@@ -1,0 +1,33 @@
+{
+  "353": {
+    "slot": 3,
+    "indicator": "xpzom",
+    "origin": 4,
+    "literal": "upravujemtelegrafickybelajaabypostupovaltakakonemeckevyslanectvoakbynastaladohodafinskosovjetskaanemeckevyslanectvobynasledkomtohoopustilohelsinkixvpripadetakehopreruseniaslovenskofinskychstykovpoziadajsvedovoprevzatieochranyslovxzaujmovvofinskuxsmeochotnikreciprocitexx",
+    "beyond_174": "venskofinskychstykovpoziadajsvedovoprevzatieochranyslovxzaujmovvofinskuxsmeochotnikreciprocitexx"
+  },
+  "458": {
+    "slot": 11,
+    "indicator": "xpzom",
+    "origin": 4,
+    "literal": "minxeinaneiipoukazalocesnbtrijednaoktobertristotisiormkonzulatuviedenvavraxvyplatuurobideutsxverechnungskasseberlinuktorejprenedostatoksiltrvapoukzpatnastdnixziadajtejupretohhedvyplatitxovyplatepodajtesemzpravu"
+  },
+  "471": {
+    "slot": 12,
+    "indicator": "mz?ns",
+    "origin": 5,
+    "literal": "prosimozvamitciakolkomoznododaazoslovdrevenychbarakovadomcovlenpreslovucelyeventevakuacienajmaprekanuelarieauradnikovdalejtextiliebielizenobuvkonzervimastpotravtnykancpotrevybenzinainepotrebyxxvecpokladajtezavelmidcvernt",
+    "literal_initial": "prosimozvamitciakolkomoznododaazoslovdrevenychbarakovadomcovlenpreslovucelyeventevakuacienajmaprekanuelarieauradnikovdalejtextiliebielizenobuvkonzervimastpotravtnykancpotrevybenzivainepotrebyxxvecpokladajtezavelmidcvernt",
+    "editorial_positions": [
+      9,
+      31,
+      101,
+      150,
+      161,
+      173,
+      215,
+      220
+    ],
+    "unchanged_32_to_100": "zoslovdrevenychbarakovadomcovlenpreslovucelyeventevakuacienajmaprekan"
+  }
+}
