@@ -28,6 +28,11 @@ TESTS = [
                         "If 607=en: gleichentags reisen 1648 ['überwachen']"]),
     ("numbering", [], ["384000 coefficient triples; 0 cyclic fits",
                        "Lexicographic leading digit, letters / all: [] []"]),
+    ("rotation", [], ["gleichen tags all fits 538", "gleichentags all fits 845",
+                      "Unique cuts of Gefolge in overlapping spans if 607 != n: 16"]),
+    ("entourage", [], ["Different assignments: ['056', '109', '390', '556', '899']",
+                       "Reserved: nprs projections: 15 attested: 2",
+                       "Published counts: 6 word starts, 3 inside words"]),
     ("predict", ["data/comparison.txt"], ["occupied slots 6 of 28"]),
 ]
 

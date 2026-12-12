@@ -10,6 +10,10 @@ The evidence points to **Crown Prince Friedrich August of Saxony travelling with
 
 ## Research update — 12 December 2026
 
+**Did the sender count the entourage?** The same five groups can read *acht Personen Gefolge* (“eight people in the entourage”) or *Begleitpersonen gedenkt* (“accompanying persons”, then “intends”). Both readings fit every numeric position in the two telegrams under the same rules. Only five entries in the proposed key change.
+
+A [test against Austrian government records](PERSONEN.md) supports the letters **PERSONEN** under specific assumptions. The word could start earlier, as in *Begleitpersonen*. The [police request and the later press reports](PERSONEN.md#the-police-request) remain separate questions.
+
 **“With five of his children”** fits the gap before *und*. The German phrase *mit fünf seiner Kinder* explains why the family word appears to end in R. The three groups before *Kinder* each occur only once, so the wording remains a proposal.
 
 A separate test places the end of *überwachen* (“to watch”) at group `779` in the 1915 comparison. That number is absent in 1904. This rules out the exact verb only if both telegrams encoded it the same way. The police could still have been asked to keep watch.
@@ -58,6 +62,8 @@ From the repository root, run the following command with Python 3.10 or later. I
 python3 verify.py
 python3 verify.py --verbose
 ```
+
+The offline checks use [published passage counts](data/passages.tsv). To recalculate them from the Austrian edition, see [Reproducing the passage counts](PERSONEN.md#reproducing-the-passage-counts).
 
 [Examine the scripts](src/) · [Read the 1904 numbers](data/target.txt) · [Check the five predictions](data/predictions.tsv)
 
