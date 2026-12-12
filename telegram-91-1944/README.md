@@ -40,6 +40,6 @@ The check maps every letter of all three messages back to its place on the sheet
 
 - [Transcription](91.txt) · [Three rows of ranks](key.json) · [All 700 body letters](positions.tsv)
 - [The 900 settings for the Berlin rows](ranking.tsv) · [Comparison with nine other sets of keys](comparison.tsv) · [Run the tests](METHOD.md#reproduction)
-- [Related project on four telegrams from the Slovak National Uprising](https://github.com/OndrejKunc/slovak-uprising-1944)
+- [Related project on four telegrams from the Slovak National Uprising](../slovak-uprising-1944/)
 
 Research by Ondřej Kunc with GPT-6.3 Astra. The documents are held by the Slovak National Archive in Bratislava and made available through HCPortal.
