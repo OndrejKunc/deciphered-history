@@ -4,6 +4,12 @@
 
 This repository documents AI-assisted work on historical ciphers. Each project includes source references, transcriptions, full or partial decipherments, a description of the method and code for verifying the results. Uncertain readings are marked.
 
+## Four dispatches during the Slovak National Uprising · September 1944
+
+Two messages mention avenging the murder of President Jozef Tiso. He was alive. The Slovak Foreign Ministry was telling diplomats in Bern and Stockholm how to explain the uprising abroad. The messages record the ministry’s allegations about Edvard Beneš and Czech agents. Their truth is a separate historical question.
+
+[Read all four dispatches](slovak-uprising-1944/DISPATCHES.md) · [How a 1943 key unlocked a 1944 message](slovak-uprising-1944/METHOD.md) · [Research files](slovak-uprising-1944/)
+
 ## Telegram 91 · Bratislava, 16 December 1944
 
 > “Má to byť Skalica.” — “It is to be Skalica.”  
@@ -13,13 +19,11 @@ That day, a telegram addressed to the Slovak prime minister arrived in Bratislav
 
 [Read the telegram in Slovak and English](telegram-91-1944/TELEGRAM.md) · [Trace the word EVAKUACIE](telegram-91-1944/) · [Check the sources](telegram-91-1944/SOURCES.md)
 
-## Four dispatches during the Slovak National Uprising · September 1944
+## A letter to Napoleon · 25 February 1814
 
-Two messages mention avenging the murder of President Jozef Tiso. He was alive. The Slovak Foreign Ministry was telling diplomats in Bern and Stockholm how to explain the uprising abroad. The messages record the ministry’s allegations about Edvard Beneš and Czech agents. Their truth is a separate historical question.
+In a letter to Napoleon, French foreign minister Armand de Caulaincourt switches from plain French to 465 groups of numbers. Building on Jean-Loko’s transcriptions and partial key, I reconstructed passages about a courier from Dijon and a cavalry regiment heading toward Chaumont. The reading is partial, and some digits still need checking against the manuscript.
 
-[Read all four dispatches](slovak-uprising-1944/DISPATCHES.md) · [How a 1943 key unlocked a 1944 message](slovak-uprising-1944/METHOD.md) · [Research files](slovak-uprising-1944/)
-
-**A separate case from Bern, 7 August 1944.** A telegram orders a diplomat to take away a passport. A file number leads back to two earlier documents. [Follow the paper trail in Czech](slovak-uprising-1944/bern-august/).
+[Read the French reconstruction and English summary](caulaincourt-1814/DISPATCH.md) · [Weigh the alternatives](caulaincourt-1814/WITNESS.md) · [Research files](caulaincourt-1814/)
 
 ## The Opava police telegram · 7 July 1904
 
@@ -27,21 +31,19 @@ Who was travelling through Silesia? A note on the back of the telegram led to a 
 
 [Explore the hypothesis](opava-telegram-1904/) · [Compare two readings of the same numbers](opava-telegram-1904/PERSONEN.md) · [Inspect all 52 groups](opava-telegram-1904/data/reading.tsv)
 
-## A letter to Napoleon · 25 February 1814
+## An order to withdraw a diplomatic passport · Bern, 7 August 1944
 
-After the dinner invitations come 465 groups of numbers. Building on Jean-Loko’s transcriptions and partial key, I reconstructed passages about a courier from Dijon and a cavalry regiment heading toward Chaumont. The reading is partial, and some digits still need checking against the manuscript.
-
-[Read the French reconstruction and English summary](caulaincourt-1814/DISPATCH.md) · [Weigh the alternatives](caulaincourt-1814/WITNESS.md) · [Research files](caulaincourt-1814/)
+A telegram orders a diplomat to take away a passport. A file number leads back to two earlier documents. [Follow the paper trail in Czech](slovak-uprising-1944/bern-august/).
 
 ## Reproduce the results
 
 From the repository root, run any of these independent checks with Python 3.10 or later. Each command runs inside its own project directory.
 
 ```sh
-(cd telegram-91-1944 && python3 reproduce.py)
 (cd slovak-uprising-1944 && python3 reproduce.py)
-(cd opava-telegram-1904 && python3 verify.py)
+(cd telegram-91-1944 && python3 reproduce.py)
 (cd caulaincourt-1814 && python3 verify.py)
+(cd opava-telegram-1904 && python3 verify.py)
 ```
 
 The two 1944 projects also include key searches. See their [December](telegram-91-1944/METHOD.md) and [September](slovak-uprising-1944/METHOD.md) methods for compiler requirements and controls. The 1904 and 1814 checks test proposed readings and alternatives. A passing test alone cannot establish that a historical interpretation is correct.
