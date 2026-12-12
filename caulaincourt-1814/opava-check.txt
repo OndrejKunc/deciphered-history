@@ -1,0 +1,4 @@
+Opava
+target.txt 0b30f4145317af0de0ddcd20f447e26a7c78593aef20d2953d696722e1897da5
+comparison.txt b503e0938f9c8d74495bde4dafa001c79e7e1192e36ee3c2f64a295f85878cc5
+all, usable, distinct, in controls, distinct in controls, repeat only, isolated: (52, 52, 41, 12, 8, 12, 28)

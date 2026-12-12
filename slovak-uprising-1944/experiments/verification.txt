@@ -1,0 +1,22 @@
+Python 3.12.16, g++ 14.2.0, Linux. The exploratory replay also used NumPy 2.3.5.
+
+$ python3 reproduce.py --recover
+80268 jobs 11858 marker kcrjt anchor 5 hits 118/120 next 44
+80264 jobs 11858 marker gsbrk anchor 4 hits 114/119 next 46
+75211 jobs 11858 marker otgsb anchor 2 hits 127/166 next 52
+80267 jobs 11858 marker qdbnz anchor 4 hits 100/108 next 37
+80263 body 435 indicator HIUAO edits 16 ending POKRACUJEM
+80264 body 265 indicator GSBRK edits 6 ending ADOKONUUJE
+80267 body 455 indicator QDBNZ edits 16 ending POKRACUJEM
+80268 body 280 indicator KCRJT edits 4 ending KONYUJEXXX
+PASS: 1435 permuted letters + 20 indicator letters = 1455 source letters.
+PASS: both position tables, Slovak readings, 42 editorial substitutions, controls and 80226.
+
+$ python3 experiments/replay.py --full
+37800 jobs
+75211 matches 137 of 147 given letters
+80263 one of 19 rotations ends POKRACUJEM, first rank 3
+3380 jobs
+0 3380
+2000 3380
+80267 matches 119 of 180 given letters

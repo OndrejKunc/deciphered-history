@@ -1,0 +1,52 @@
+# Position de départ et unités proposées. Un élément par numéro.
+# Sans suffixe = lecture privilégiée, ~ = probable, ? = essai, _ = lacune.
+# <p> = séparateur possible, <x> = queue non interprétée. Les apostrophes sont éditoriales.
+1 <p> il~ paraît? que? _ _ c?
+8 d un _ _ qui était _ _ n~
+17 _ re~ _ atten~ du~ ce ma t in
+26 à~ La n gres de _ se porte sur Cha
+36 u mo nt <p> d après ce qui re
+45 vient~ de chez les plénipotentiaires ils~ parais~ sent~ croire
+54 que leur? armée~ doit~ s arrêter~ et p~ rendre~ position?
+64 <p> quelques é~ qui pa~ ge~ et de_l’~
+72 artillerie? qui~ étaient~ dé? jà? sur la r
+80 ou te de Di i on ont~ reçu
+88 contre ordre et~ ont? re pas se~ par?
+96 la ville ce ma t in pour se?
+104 porte du cô~ té de~ La n gres <p>
+113 <p> il est arri vé~ à _ heures un
+122 courrier autrichien ven ant de Di j on <p>
+131 le po s ti l lon que j’ai~ fait
+140 int~ erro~ gé dit n avoir rien ou i
+149 dire~ <p> un particulier de cette~ ville que j
+158 avais envoyé~ à La n gres où il arri
+167 va hi er à mi di et d où
+176 il est re parti ce ma t in~ ra
+185 p~ porte <p> que on avait aucun avis? à
+194 La n gres que les~ _ fu~ _
+202 re traite~ <p> que plus ieurs ré gi
+210 ment d infanterie ven ant~ de? bas~ es?
+218 y avai ent pas sé depuis? quelques jour se~
+227 di ri ge~ ant~ sur Cha u mo nt <p>
+237 a~ hi er à _ heures d? u~ soir?
+246 un ré gi ment de c u i ra
+255 s si er se port ant de La n
+264 gres sur Cha u mo nt <p> on fait à~
+274 La~ n gres _ de _ <p> que _ portes~
+284 sont dé jà _ ré~ es~ <p> que l'on
+293 con stru~ it~ des re d ou tes
+301 au t ou r de_la ville <p> que _
+310 pi~ è~ ces~ d artillerie? y arriv~ en?
+318 core? hi er <p> il n y a
+326 aucun mouvement de La n gres sur Ves?
+334 ou l~ <p> il a~ ren~ contre~ le~ à? A~
+344 r c _ quelques dé~ tache~ ments infanterie et ca
+354 va le ri e _ que des~ tra~ ns~ port?
+364 ven ant de Châ ti l lon <p> le plus grand?
+375 nom~ bre? et les _ se porte nt~ par Mo n ti gny~
+388 à? Bar? sur Au~ be? <p> quelques cha r re t tes al~ l
+402 aient? à La n gres <p> on cro y ait~ à l~ an~ gres~
+416 que l Empereur-d'~ Autriche s y rend rait de sa _ le? <p>
+429 il a~ ren~ contre~ à~ Va~ r c _ l int~ en~ dant~ de_l’
+443 armée autrichienne qui se rend a~ au près de_l’~ Empereur-d’~ Autriche à~
+455 Cha u mo nt <p> <x> <x> <x> <x> <x> <x>

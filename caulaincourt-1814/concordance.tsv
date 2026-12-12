@@ -1,0 +1,239 @@
+code	proposals_by_position	distinct_normalized_forms	prior
+5	130=<p> 280=<p> 336=<p>	0	qu
+7	39=<p> 113=<p> 307=<p>	0	de
+9	63=position?	1	ses
+13	382=nt~	1	t
+14	290=<p> 371=<p>	0	m
+16	27=La 96=la 109=La 262=La 329=La	1	la
+18	60=et 70=et 173=et 352=et 377=et	1	et
+28	36=u 233=u 244=u~ 252=u 267=u 456=u	1	les
+30	145=avoir 190=avait 219=avai	3	avoir
+36	1=<p> 204=<p> 270=<p> 428=<p>	0	tems
+40	379=_	0	l
+45	21=du~ 105=du	1	du
+53	426=_	0	
+56	139=fait 272=fait	1	faire
+59	189=on 271=on	1	on
+62	375=nom~	1	au
+64	201=_	0	
+66	301=au 391=Au~	1	au
+73	152=particulier	1	particuliere
+87	57=doit~	1	doivent
+89	78=la 161=La 404=La	1	la
+104	450=près	1	pre
+108	374=grand?	1	
+116	357=e	1	eprouve
+120	273=à~ 430=a~	1	
+140	147=ou 175=où 303=ou 334=ou	1	ou
+150	24=t 100=t 182=t	1	sort
+154	13=était	1	etait
+160	194=La	1	la
+169	59=arrêter~	1	tan
+170	454=à~	1	
+175	192=avis?	1	
+183	464=<x>	0	preuve
+195	389=Bar?	1	
+200	28=n 110=n 144=n 263=n 330=n 385=n	1	n
+203	45=vient~	1	vie
+221	228=ri 356=ri	1	ri
+224	20=atten~	1	
+230	200=fu~	1	fu
+231	11=_ 199=_	0	
+233	363=port?	1	
+238	321=<p> 393=<p>	0	
+242	116=arri 166=arri 316=arriv~	2	
+245	42=ce 98=ce	1	ce
+252	48=les 378=les	1	europe
+264	4=que? 137=que 205=que 291=que 416=que	1	que
+271	31=_	0	
+275	207=ieurs	1	ieurs
+284	153=de	1	de
+286	300=tes 399=tes	1	qu
+291	392=be?	1	
+298	295=it~	1	
+302	131=le 372=le	1	le
+303	279=_	0	
+307	341=le~ 355=le 427=le?	1	le
+319	160=à 193=à 403=à	1	a
+320	349=tache~	1	
+327	333=Ves?	1	d
+344	90=et~	1	cette
+348	32=se 258=se 380=se	1	se
+354	318=core?	1	corps
+355	309=_	0	
+363	400=al~	1	m
+365	211=d	1	d
+366	305=de_la	1	la
+371	418=Empereur-d'~	1	a
+376	102=pour	1	pour
+386	154=cette~	1	
+400	33=porte 104=porte 186=porte 259=port 283=portes~ 381=porte	3	porte
+415	3=paraît? 51=parais~	2	on
+419	168=hi 238=hi 319=hi	1	hier
+424	56=armée~ 443=armée	1	anglaise
+429	322=il 337=il	1	il
+430	141=erro~	1	
+432	62=rendre~ 422=rend 447=rend	2	rendre
+436	203=traite~	1	traiter
+438	284=sont	1	son
+441	448=a~	1	a
+449	79=r	1	rhin
+453	123=autrichien 419=Autriche 444=autrichienne 453=Autriche	3	autrichiens
+454	136=lon 292=l'on 370=lon	1	lui
+459	206=plus 373=plus	1	plus
+461	52=sent~	1	nt
+462	115=est 177=est	1	ion
+475	402=aient?	1	a
+476	125=ant 260=ant 365=ant	1	an
+478	81=te 107=té	1	te
+483	369=l 417=l	1	
+494	88=contre 340=contre~ 432=contre~	1	roj
+495	26=à~ 338=a~ 388=à?	1	ri
+496	68=pa~	1	occupation
+500	5=_ 241=_	0	
+501	22=ce 180=ce	1	ce
+502	465=<x>	0	ps
+503	17=_	0	
+505	132=po	1	
+512	179=parti	1	partir
+516	281=que 308=que	1	que
+524	414=an~	1	
+525	185=p~	1	pr
+537	353=ca	1	la
+539	44=re 202=re 208=ré	1	re
+541	265=sur 332=sur 390=sur	1	sur
+552	97=ville 155=ville 306=ville	1	
+555	235=nt 362=ns~ 458=nt	2	
+559	342=à? 433=à~	1	a
+572	187=<p> 282=_ 459=<p>	0	nt
+574	285=dé 366=de 424=de	1	de
+575	61=p~	1	co
+582	463=<x>	0	
+588	55=leur?	1	
+600	14=_	0	
+607	310=pi~	1	pi
+609	41=après	1	apres
+613	452=Empereur-d’~	1	ne
+621	304=r 344=r 396=r 435=r	1	iat
+623	149=dire~	1	
+628	159=envoyé~	1	
+641	124=ven 213=ven 364=ven	1	et
+642	212=infanterie 351=infanterie	1	
+645	108=de~	1	
+647	128=j 157=j	1	quelle
+649	172=di 227=di	1	imprevus
+656	461=<x>	0	que
+657	69=ge~ 142=gé 229=ge~	1	ge
+659	184=ra 254=ra	1	des
+660	89=ordre	1	ordres
+669	197=que 359=que	1	que
+674	7=c?	1	ne
+675	437=_	0	
+678	191=aucun 326=aucun	1	
+683	360=des~	1	int
+684	176=il	1	ne
+693	92=re 247=ré	1	floret
+706	387=gny~	1	gny
+707	255=s	1	s
+710	53=croire 409=cro	2	croire
+716	225=jour	1	meme
+718	94=se~ 222=sé 446=se	1	en
+729	87=reçu	1	recu
+730	8=d 40=d 174=d 298=d 313=d	1	d
+731	91=ont?	1	ons
+735	138=j’ai~	1	ai
+740	135=l 401=l 413=l~	1	l
+744	2=il~ 50=ils~ 114=il 165=il 429=il	2	il
+747	423=rait	1	nt
+751	84=i 148=i 253=i	1	j
+755	19=_	0	
+758	169=er 239=er 257=er 320=er	1	separes
+759	37=mo 234=mo 268=mo 384=Mo 457=mo	1	mo
+765	250=de	1	de
+766	277=_	0	
+769	296=des	1	des
+771	158=avais	1	avait
+774	80=ou 164=où 299=ou	1	(nulle)
+775	29=gres 111=gres 163=gres 196=gres 264=gres 276=gres 331=gres 406=gres 415=gres~	1	jai
+778	6=_	0	
+781	18=re~ 178=re 288=ré~ 297=re 397=re	1	re
+798	383=par	1	par
+800	118=à 170=à 240=à 325=a 343=A~ 412=à	1	a
+804	287=_	0	sur
+806	171=mi	1	mis
+808	15=_	0	to
+811	122=courrier	1	courrier
+814	140=int~ 439=int~	1	
+815	85=on 129=on 408=on	1	ont
+817	218=y 315=y 324=y 410=y 421=y	1	cont
+819	183=in~ 376=bre?	2	y
+826	106=cô~	1	
+829	25=in 101=in	1	in
+835	302=t 398=t	1	de
+838	47=chez	1	d
+839	245=soir?	1	con
+844	294=stru~	1	tru
+845	278=de	1	de
+864	188=que	1	re
+868	34=sur 77=sur 231=sur	1	sur
+877	335=l~ 438=l	1	l
+878	237=a~	1	a
+881	99=ma	1	ma
+886	71=de_l’~ 442=de_l’ 451=de_l’~	1	de
+889	226=se~	1	tro
+894	256=si	1	si
+899	214=ant~ 230=ant~	1	(nulle)
+900	210=ment 249=ment 350=ments	2	ment
+904	9=un 121=un 151=un 246=un	1	une
+909	65=quelques 224=quelques 347=quelques 394=quelques	1	is
+911	441=dant~	1	dans
+926	73=qui~	1	qui
+929	49=plénipotentiaires	1	plenipote
+930	251=c 345=c 436=c	1	c
+935	66=é~ 311=è~	1	
+943	16=n~ 162=n 195=n 275=n 323=n 405=n	1	n
+952	216=bas~	1	bas
+953	312=ces~	1	es
+959	425=sa	1	sa
+963	440=en~	1	ie
+967	167=va 354=va 434=Va~	1	va
+977	209=gi 248=gi	1	gi
+983	286=jà	1	ja
+984	83=Di 127=Di	1	de
+988	35=Cha 232=Cha 266=Cha 367=Châ 395=cha 455=Cha	1	
+993	223=depuis? 243=d?	2	
+996	143=dit	1	dit
+999	462=<x>	0	au
+1002	64=<p> 150=<p> 236=<p> 407=<p>	0	re
+1009	449=au	1	au
+1013	10=_	0	
+1020	74=étaient~	1	etaient
+1021	93=pas 221=pas	1	pas
+1027	95=par?	1	es
+1040	460=<x>	0	j
+1041	58=s 133=s 420=s	1	es
+1048	146=rien	1	rien
+1049	103=se?	1	de
+1062	327=mouvement	1	mouvement
+1064	120=heures 242=heures	1	impor
+1065	198=les~	1	
+1067	72=artillerie? 314=artillerie?	1	m
+1069	215=de?	1	
+1079	346=_	0	tandis
+1083	23=ma 181=ma	1	
+1089	75=dé? 126=de 261=de 348=dé~	1	de
+1094	12=qui 43=qui 67=qui 445=qui	1	qui
+1100	76=jà?	1	
+1101	317=en? 339=ren~ 431=ren~	2	en
+1102	134=ti 368=ti 386=ti	1	ti
+1122	220=ent	1	ent
+1123	38=nt 269=nt	1	ans
+1147	30=de 46=de 82=de 328=de	1	de
+1151	293=con	1	con
+1152	411=ait~	1	ai
+1161	274=La~	1	
+1172	361=tra~	1	est
+1191	54=que 156=que	1	que
+1192	112=<p>	0	lutte
+1194	86=ont~	1	ons
+1200	217=es? 289=es~	1	ies

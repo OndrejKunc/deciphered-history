@@ -1,0 +1,2 @@
+s=open('ff170.cpp').read().replace('int align,int step,F power','int align,int step,int pin,int stage,F power').replace('d*step+w[d])%w[d]);','d*step+w[d])%w[d],1,d==stage?&pin:nullptr);').replace('array<int,5>','array<int,6>').replace('jobs.push_back({i,x,y,z,a});','for(int j=1;j<(st==0?x:st==1?y:z);j++)jobs.push_back({i,x,y,z,a,j});').replace('[i,x,y,z,a]','[i,x,y,z,a,j]').replace('x,y,z,a,st,power','x,y,z,a,0,j,st,power')
+open('pin170.cpp','w').write(s)

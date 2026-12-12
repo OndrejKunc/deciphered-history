@@ -1,0 +1,323 @@
+Baseline (entries, flagged, direct, incl. alternatives): (581, 108, 132, 140)
+Editorial grades: {'sep': 21, 'B': 89, 'C': 30, 'gap': 29, 'A': 296}
+A or B with ordinary source token: 363
+Choices outside consensus: {4: 264, 55: 588, 73: 926, 310: 607}
+Unique forms with multiple A readings: [(30, ['avai', 'avait', 'avoir']), (400, ['port', 'porte']), (453, ['autriche', 'autrichien', 'autrichienne']), (710, ['cro', 'croire']), (900, ['ment', 'ments'])]
+Shared exact trigrams and tetragrams: (4, 1)
+3 {(245, 881, 150): 1, (881, 150, 829): 1, (419, 758, 800): 1}
+4 {(245, 881, 150, 829): 1}
+Shuffles meeting or exceeding the observed count: [0, 0] of 10000
+(16, 200, 775) [27, 109, 262, 329]
+(89, 943, 775) [161, 404]
+(160, 943, 775) [194]
+(1161, 943, 775) [274]
+(988, 28, 759, 555) [232, 455]
+(988, 28, 759, 1123) [35, 266]
+(419, 758, 800) [168, 238]
+(641, 476) [124, 364]
+(245, 881, 150, 829) [98]
+(454,) [136, 292, 370]
+(775,) [29, 111, 163, 196, 264, 276, 331, 406, 415]
+(494,) [88, 340, 432]
+(621, 930) [344, 435]
+Common tail codes: [183, 502, 656, 999, 1040]
+historical 48 joint word tuples, independent 251 test: []
+132 ['castillon', 'castillons', 'chastillon', 'chastillons', 'postillon', 'postillons']
+367 ['chatillon', 'chatillons']
+35 ['chaumonl', 'chaumonls', 'chaumont', 'chaumonts']
+297 ['redoute', 'redoutes']
+301 ['autour']
+395 ['charrette', 'charrettes']
+shared stems {988: ['cha'], 454: ['lon', 'lons'], 621: ['r'], 835: ['t'], 286: ['te', 'tes']}
+Hunspell 16 joint word tuples, independent 251 test: ['cuirassier']
+132 ['croustillon', 'croustillons', 'postillon', 'postillons']
+367 ['chatillon', 'chatillons']
+35 ['chaumont', 'chaumonts']
+297 ['redoute', 'redoutes']
+301 ['autour']
+395 ['charrette', 'charrettes']
+shared stems {988: ['cha'], 454: ['lon', 'lons'], 621: ['r'], 835: ['t'], 286: ['te', 'tes']}
+intersection of joint tuples 8
+postillon chatillon chaumont redoute autour charrette
+postillon chatillon chaumont redoutes autour charrettes
+postillon chatillon chaumonts redoute autour charrette
+postillon chatillon chaumonts redoutes autour charrettes
+postillons chatillons chaumont redoute autour charrette
+postillons chatillons chaumont redoutes autour charrettes
+postillons chatillons chaumonts redoute autour charrette
+postillons chatillons chaumonts redoutes autour charrettes
+132 [505, 1041, 1102, 740, 454]
+367 [988, 1102, 483, 454]
+35 [988, 28, 759, 1123]
+297 [781, 730, 774, 286]
+301 [66, 835, 140, 621]
+395 [988, 621, 781, 835, 286]
+251 [930, 28, 751, 659, 707, 894, 758]
+Variant 55 568 A [568, 588] B [568] tested 588
+Variant 73 916 A [916, 926] B [916] tested 926
+Variant 310 667 A [607, 667] B [667] tested 607
+Variant 226 0 A [689] B [889] tested 889
+Variant 434 967 A [267, 967] B [967] tested 267
+Variant 61 575 A [575, 595] B [575, 579] tested 525
+Exact 7 vs 10 overlap (non-numeric blocks excluded): 465 1340 610929 [(0, 517002), (1, 86420), (2, 7073), (3, 379), (4, 50), (5, 4), (6, 1)]
+Maximal pairs, one-based [(459, 1275, [183, 502, 572, 656, 999, 1040])]
+Control windows: + = candidate included in A/B (merged only for 130)
+f973r L02 12 740 319 621 806 1102 245 438 449 280 509 1200 / f976v L16 l'armistice sont rompues +++++++++++/+++++++++++
+f969v L02 9 621 280 509 116 684 12 889 / f974 L11 rompue il ne se +++++++/+++++++
+f970r L07 7 621 280 509 351 / f974v L09 rompue ++++/++++
+f970r L12 5 800 208 774 621 / f974v L14 amour ++++/+-+-
+f970r L04 6 828 251 621 606 / f974v L06 affirme ++++/++++
+f884v L04 4 509 / f884v T04 pu +
+f884v L06 8 438 / f884v T06 sont +
+f973v L03 2 245 881 150 829 / f976v L18 ce matin ++++/++++
+3 controls {} 72 {621: ['r'], 449: ['r'], 280: ['o', 'om', 'omp'], 509: ['m', 'mp', 'mpu', 'p', 'pu', 'u'], 1200: ['es', 'pues', 'ues']}
+3 controls {509: 'pu', 319: 'a', 245: 'ce'} 4 {621: ['r'], 449: ['r'], 280: ['om'], 509: ['pu'], 1200: ['es']}
+5 controls, no seeds 648 {621: ['r'], 449: ['r'], 280: ['o', 'om', 'omp'], 509: ['m', 'mp', 'mpu', 'p', 'pu', 'u'], 1200: ['es', 'pues', 'ues']}
+3 controls, no seeds, up to 8 letters 90 {621: ['r'], 449: ['r']}
+4 controls without amour, PU and E 36 {621: ['r'], 449: ['r'], 280: ['om'], 509: ['pu'], 1200: ['es']}
+f969r L01 12 916 / f974 L02 lu +/+
+f969v L09 6 916 835 639 / f974 L17 lutte +++/+++
+f971r L13 13 800 751 140 639 / f975v L04 a ajouté ++++/++++
+f970r L01 1 781 775 835 679 / f974v L03 regrète ++++/-+++
+REGRETE {} 12 {835: ['t'], 639: ['te'], 775: ['e', 'egre', 'gre', 're'], 781: ['r', 're', 'reg', 'regr']}
+REGRETE {140: 'ou', 781: 're', 679: 'e'} 1 {835: ['t'], 639: ['te'], 775: ['gre'], 781: ['re']}
+f970v L06 10 886 371 450 / f974v L21 de l'Empereur d'autriche +++/++-
+f971v L05 3 886 155 / f975v L10 de l'angleterre ++/++
+f971v L14 11 886 950 806 1102 245 / f976 L04 de l'armistice +++++/++++-
+f972r L06 7 886 424 155 / f976 L10 de l'armée anglaise +++/+++
+f972r L07 3 886 112 / f976 L10 de l'occasion ++/+-
+f972v L04 10 886 43 / f976v L04 de l'allemagne ++/++
+f969r L08 6 366 101 74 / f974 L08 de la paix générale +++/+++
+f969v L09 5 366 916 835 639 / f974 L16 de la lutte ++++/++++
+f972r L09 7 366 101 / f976 L13 de la paix ++/++
+f971v L08 3 366 101 / f975v L14 de la paix ++/++
+f969v L02 3 744 623 669 / f974 L10 il dit que +++/+-+
+f970r L07 1 1041 224 800 1093 / f974v L09 s'attendre à voir ++++/+-++
+f970v L03 9 588 474 / f974v L18 leur armée ++/-+
+f884 L04 4 926 / f884 T04 qui +
+f971r L07 15 1065 453 800 15 56 376 / f975 L16 les autrichiens ont tout fait pour ++++++/++++++
+f971v L02 12 1191 909 187 / f975v L07 que quelque desir +++/+++
+f970v L13 17 935 786 / f975 L09 épuiserait ++/-+
+f884v L09 7 66 62 1147 / f884v T09 au nom de +++
+f972r L03 3 877 443 1018 78 327 740 879 712 835 415 / f976 L07 Lord Wellington ++++++++++/+++++-++++
+f972r L12 9 735 509 84 / f976 L16 j'ai pu en +++/+++
+f971r L14 3 775 509 1093 / f975v L04 j'ai pu voir +++/+++
+f971r L14 9 751 140 621 200 1009 / f975v L05 journaux +++++/++-++
+f884 L10 7 1172 1123 777 606 116 / f884 T10 transformée +++++
+f969r L04 1 1172 1123 181 / f974 L04 transmettre +++/-++
+f971r L02 4 683 805 545 / f975 L11 des alliés +++/-++
+f884v L04 8 184 607 250 815 / f884v T04 opinion ++++
+f971r L06 8 537 607 370 307 / f975 L15 Capitale +-++/++++
+f971r L06 4 945 496 670 / f975 L15 occupation +++/+++
+f884v L10 7 829 649 953 / f884v T10 indices +++
+f970r L09 14 663 495 251 953 / f974v L12 sacrifices ++++/++++
+f971v L07 10 116 293 657 / f975v L13 exige +++/+++
+f884 L07 10 667 409 / f884 T07 faisant ++
+Cross-check 953 using 251 from affirme 21 {251: ['fi', 'i'], 953: ['ces'], 495: ['acri', 'cri', 'crif', 'i', 'if', 'ri', 'rif']}
+f972r L05 6 188 607 250 815 / f976 L09 opinion +-++/-++-
+f971v L09 1 649 409 / f975v L15 disant ++/++
+f884 L05 1 1031 959 657 / f884 T05 passages +++
+f884 L01 6 952 959 395 / f884 T01 Bassano +++
+Extended sensitivity {'via251': ['ces'], 607: ['i', 'p', 'pi'], 667: ['f', 'fa', 'fai', 'fais', 'faisa', 'faisan'], 657: ['e', 'ge', 'ige'], 496: ['a', 'at', 'ati', 'atio', 'c', 'cc', 'ccu', 'ccup', 'ccupa', 'ccupat', 'ccupati', 'ccupatio', 'cu', 'cup', 'cupa', 'cupat', 'cupati', 'cupatio', 'i', 'io', 'o', 'p', 'pa', 'pat', 'pati', 'patio', 't', 'ti', 'tio', 'u', 'up', 'upa', 'upat', 'upati', 'upatio'], 953: ['ces'], 'via409': ['fa', 'fai', 'fais', 'faisa', 'faisan'], 'via959': ['ge']}
+Allowable splits {'via251': ['ces'], 607: ['i', 'p', 'pi'], 667: ['fai', 'fais'], 953: ['ces', 'es', 'ices', 's'], 657: ['e', 'ge', 'ige'], 496: ['cupa', 'pa', 'pat', 'pati', 'upa', 'upat']}
+historical
+Marginal candidates 39 1984
+narrow 1 Counter({607: 1}) [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces')]
+all cuts 108 Counter({607: 105, 667: 3}) omitted
+all cuts + occupation 7 Counter({607: 7}) [('equipage', 'iees', 607, 'e', 'pa', 'ge', 'i', 'es'), ('equipage', 'ies', 607, 'e', 'pa', 'ge', 'i', 's'), ('equipage', 'pees', 607, 'e', 'pa', 'ge', 'p', 'es'), ('equipage', 'pes', 607, 'e', 'pa', 'ge', 'p', 's'), ('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipage', 'pies', 607, 'e', 'pa', 'ge', 'pi', 's'), ('esquipage', 'peses', 607, 'es', 'pa', 'ge', 'p', 'es')]
+all cuts + occupation + e 6 Counter({607: 6}) [('equipage', 'iees', 607, 'e', 'pa', 'ge', 'i', 'es'), ('equipage', 'ies', 607, 'e', 'pa', 'ge', 'i', 's'), ('equipage', 'pees', 607, 'e', 'pa', 'ge', 'p', 'es'), ('equipage', 'pes', 607, 'e', 'pa', 'ge', 'p', 's'), ('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipage', 'pies', 607, 'e', 'pa', 'ge', 'pi', 's')]
+all cuts + occupation + 251 1 Counter({607: 1}) [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces')]
+all cuts + 251 16 Counter({607: 16}) omitted
+Up to 8 letters + occupation + 251 [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipe', 'pieces', 607, 'e', 'p', 'e', 'pi', 'ces'), ('equite', 'pieces', 607, 'e', 't', 'e', 'pi', 'ces')]
+Plus disant [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipe', 'pieces', 607, 'e', 'p', 'e', 'pi', 'ces'), ('equite', 'pieces', 607, 'e', 't', 'e', 'pi', 'ces')]
+Plus passage (singularized) and Bassano [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces')]
+Hunspell
+Marginal candidates 96 1455
+narrow 1 Counter({607: 1}) [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces')]
+all cuts 63 Counter({607: 63}) omitted
+all cuts + occupation 2 Counter({607: 2}) [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipage', 'pies', 607, 'e', 'pa', 'ge', 'pi', 's')]
+all cuts + occupation + e 2 Counter({607: 2}) [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipage', 'pies', 607, 'e', 'pa', 'ge', 'pi', 's')]
+all cuts + occupation + 251 1 Counter({607: 1}) [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces')]
+all cuts + 251 16 Counter({607: 16}) omitted
+Up to 8 letters + occupation + 251 [('equipage', 'feces', 667, 'e', 'pa', 'ge', 'f', 'ces'), ('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipe', 'feces', 667, 'e', 'p', 'e', 'f', 'ces'), ('equipe', 'pieces', 607, 'e', 'p', 'e', 'pi', 'ces'), ('equite', 'feces', 667, 'e', 't', 'e', 'f', 'ces'), ('equite', 'pieces', 607, 'e', 't', 'e', 'pi', 'ces')]
+Plus disant [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces'), ('equipe', 'pieces', 607, 'e', 'p', 'e', 'pi', 'ces'), ('equite', 'pieces', 607, 'e', 't', 'e', 'pi', 'ces')]
+Plus passage (singularized) and Bassano [('equipage', 'pieces', 607, 'e', 'pa', 'ge', 'pi', 'ces')]
+f973r L01 1 66 759 900 / f976v L14 au moment +++/+++
+f970r L03 8 66 759 900 136 / f974v L05 au moment même ++++/++++
+f971v L01 13 84 155 136 / f975v L05 en angleterre même +++/---
+f884 L01 2 302 / f884 T01 le +
+f970v L03 3 307 / f974v L17 le mouvement +/+
+f971v L02 13 909 / f975v L07 quelque +/+
+f970r L07 11 302 716 136 / f974v L09 le jour même +++/-++
+LE 302 joint splits 21 136/716 [('meme', 'jour')] without LE anchor [('ejour',), ('jour',), ('our',), ('r',), ('ur',)]
+f970r L07 11 307 716 136 / f974v L09 le jour même -++/+++
+LE 307 joint splits 21 136/716 [('meme', 'jour')] without LE anchor [('ejour',), ('jour',), ('our',), ('r',), ('ur',)]
+f970v L07 7 771 839 1191 674 154 / f975 L01 avait pensé que c'était +++++/+++++
+f971v L09 5 4 66 1071 / f975v L16 4 au soir +++/+++
+f884v L04 5 525 432 / f884v T04 prendre ++
+f970r L06 2 659 575 556 457 / f974v L07 rapproche ++++/++++
+f970v L09 2 556 251 673 / f975 L03 profiter +++/++-
+f970r L12 9 556 104 / f974v L14 propre ++/++
+PRENDRE, RAP PORTE is conjectural 15 [('ra', 'p', 'p', 'rendre')]
+omit prendre 201 575 [('a',), ('ap',), ('p',)]
+omit rapporte 216 575 [('a',), ('ap',), ('p',)]
+omit profiter 25 575 [('p',), ('pp',), ('ppr',), ('ppro',), ('pproc',), ('pr',), ('pro',), ('proc',)]
+f970r L09 6 432 / f974v L11 rendre +/+
+f884v L08 7 1039 9 / f884v T08 disposés ++
+f971r L01 9 575 655 / f975 L10 tantot ++/++
+Forcing a single literal 575 also in tantot: 0 solutions.
+61 alternatives ([575, 595], [575, 579]) 130 B SUPPOSITION 5?5[525|575]
+f971r L08 6 116 1175 633 / f975 L17 éviter +++/+++
+f971r L08 13 1175 200 1041 461 / f975 L17 vinssent ++++/++++
+1175/461 with N,S [('vi', 'sent')]
+f972r L01 12 415 162 / f976 L05 paraissaient ++/+-
+f972r L01 12 415 167 / f976 L05 paraissaient +-/++
+415,162,461 [('parais', 'saient', 'sent')] opening variant ([164, 264], [164])
+f970r L01 11 415 1077 56 / f974v L03 on aurait fait +++/+++
+f972r L06 9 155 344 735 / f976 L10 anglaise et j'ai +++/+++
+f969v L02 6 388 / f974 L10 cette négociation +/+
+f969v L09 1 388 556 454 1054 / f974 L16 cette prolongation ++++/++++
+f970v L05 2 255 388 1061 / f974v L19 dans cette persuasion +++/+++
+130 CETTE f884 L10 4 38?8?[388|344] ?44[344|944]
+130 CETTE f884v L04 7 38?8?[388|344] 3?4[384|344]
+f970r L06 1 718 659 575 556 457 / f974v L07 se rapproche +++++/+++++
+f970r L10 5 718 454 / f974v L12 selon ++/++
+f969v L09 2 556 454 1054 / f974 L16 prolongation +++/+++
+f972v L01 5 633 606 707 / f976v L01 termes +++/-++
+f973r L01 10 751 467 525 1101 730 707 / f976v L14 j'apprends ++++++/-+++++
+f884v L12 10 681 525 192 / f884v T12 supposition +++
+Second route to PRENDRE 168 [('ra', 'p', 'p', 'rendre', 's', 'p'), ('ra', 'p', 'p', 'rendre', 's', 'pr'), ('ra', 'p', 'p', 'rendre', 's', 'pre'), ('ra', 'p', 'p', 'rendre', 's', 'pren'), ('ra', 'p', 'p', 'rendre', 's', 'r'), ('ra', 'p', 'p', 'rendre', 's', 're'), ('ra', 'p', 'p', 'rendre', 's', 'ren')]
+Without cavalry proposal [('r', 'ap'), ('ra', 'p')]
+With 467 AP, 730 D, 1101 REN. Compare [1101, 494] [1101, 494]
+f884 L06 12 1039 239 / f884 T06 dispenser ++
+#63 without guessed DIS [('d', 'isposes'), ('di', 'sposes'), ('dis', 'poses'), ('disp', 'oses')]
+f970r L05 7 1009 / f974v L07 au +/+
+f970r L05 8 633 437 / f974v L07 terme ++/++
+f971r L08 6 116 1175 633 / f975 L17 éviter +++/+++
+f971r L08 13 1175 200 1041 461 / f975 L17 vinssent ++++/++++
+f970v L02 9 1041 3 / f974v L17 s'est ++/++
+f972r L01 2 200 1009 747 / f976 L04 n'aurait +++/-++
+f971r L02 8 351 1175 575 / f975 L11 évitant +++/+++
+Control-only branch: [{1009: 'au', 633: 'ter', 437: 'me', 116: 'e', 1175: 'vi', 200: 'n', 1041: 's', 461: 'sent', 3: 'est', 747: 'rait', 351: 'e', 575: 'tant'}]
+f972r L03 6 78 327 740 879 712 835 415 / f976 L07 Wellington +++++++/++-++++
+f972v L04 5 489 930 78 221 639 / f976v L04 sécurité +++++/+-+-+
+f971r L07 2 930 78 89 778 / f975 L15 culable ++++/++--
+Wellington normalization velington [('e',)]
+Wellington normalization vvelington [('ve',)]
+Wellington normalization vellington [('el',)]
+Wellington normalization vvellington [('vel',)]
+If 327 can alternate VE/VES: VES + OU + L. Not a unique geographic identification.
+Transport last group A/B ([233], [293])
+f970r L04 6 828 251 621 606 / f974v L06 affirme ++++/++++
+f970r L05 10 251 1098 / f974v L07 fixé ++/++
+f884 L01 6 952 959 395 / f884 T01 Bassano +++
+f884v L10 7 829 649 953 / f884v T10 indices +++
+f970r L02 3 959 251 253 / f974v L04 sacrifices +++/+++
+f970r L09 14 663 495 251 953 / f974v L12 sacrifices ++++/++++
+All common contiguous deletion results [('safices', 's', 'a', 'fi', 'ces', 'sa', 'ces')]
+Second occurrence literal, 495 [('acri',), ('cri',), ('i',), ('ri',)]
+f884v L06 4 643 1093 / f884v T06 savoir ++
+f971r L14 4 509 1093 / f975v L04 pu voir ++/++
+Literal BASSANO with VOIR [('bas', 'sa', 'no')] #216-217 [952, 1200]
+f971v L05 8 911 / f975v L10 dans son +/+
+f971v L06 10 319 181 911 / f975v L12 à mettre dans +++/+++
+f969r L04 1 1172 1123 181 / f974 L04 transmettre +++/-++
+trans 4 11 24 ['transport']
+trans 4 + s 8 17 ['transports']
+trans 5 24 61 ['transcrire', 'transition', 'transport', 'transports']
+tran 4 14 19 ['tranche', 'tranchee', 'trancher', 'tranches', 'trans']
+historical verbs: base / extra group / omit Langres / omit postillon [['paraissent'], ['paraissent'], ['paraissaient', 'paraissent', 'parent'], ['paraissaient', 'paraissait', 'paraissant', 'paraissent', 'parait', 'parant', 'parent', 'part', 'pat']]
+historical interroge 4 963 dan 1 ['intendant']
+historical interroge 4 943 dan 1 ['intendant']
+historical interroge 4 943 da 1 ['intendant']
+historical interroge 4 943 d 6 ['intend', 'intendant', 'intended', 'intendeds', 'intending', 'intends']
+historical interroge 8 963 dan 16 ['independance', 'independances', 'independant', 'independante', 'independantes', 'independants', 'inondant', 'inondants', 'intendance', 'intendances', 'intendant', 'intendants', 'iordan', 'iordans', 'iourdan', 'iourdans']
+historical interroge 8 943 dan 4 ['intendance', 'intendances', 'intendant', 'intendants']
+Hunspell verbs: base / extra group / omit Langres / omit postillon [[], [], ['parent'], ['parent', 'part', 'pat', 'pt']]
+Hunspell interroge 4 963 dan 2 ['intendant', 'intimidant']
+Hunspell interroge 4 943 dan 1 ['intendant']
+Hunspell interroge 4 943 da 1 ['intendant']
+Hunspell interroge 4 943 d 1 ['intendant']
+Hunspell interroge 8 963 dan 28 []
+Hunspell interroge 8 943 dan 4 ['intendance', 'intendances', 'intendant', 'intendants']
+A/B one differing digit 8 2->7 3 7->2 0
+A/B one differing digit 138 2->7 45 7->2 1
+f970v L12 11 1027 449 / f975 L08 Paris +-/-+
+f971r L04 13 798 449 / f975 L13 Paris ++/+-
+f884v L10 1 50 1027 / f884v T10 ouvertures ++
+No.130 23: ['1', '8?55[855|355]'] ['1', '855']
+119 and 309 ([353, 355], [353, 355, 555]) ([355], [355])
+Caulaincourt
+all, usable, distinct, in controls, distinct in controls, repeat only, isolated: (465, 440, 229, 357, 170, 42, 41)
+n130_merged.txt 273 slots, 260 usable
+n170_consensus.txt 1340 slots, 1119 usable
+28 ordinary codes: windows, median, maximum 152 34.0 50
+f969v L02 9 621 280 509 116 / f974 L11 rompue ++++/++++
+f973r L02 12 740 319 621 806 1102 245 / f976v L16 l'armistice ++++++/++++++
+f970r L03 6 781 806 / f974v L05 remis ++/++
+f973v L03 2 245 881 150 829 / f976v L18 ce matin ++++/++++
+f969r L01 2 821 781 150 / f974 L02 Floret +++/+++
+f972r L05 12 821 693 150 / f976 L09 Floret +++/-++
+f970r L06 1 718 659 575 556 457 / f974v L07 se rapproche +++++/+++++
+f970r L10 5 718 454 / f974v L12 selon ++/++
+f969v L09 2 556 454 1054 / f974 L16 prolongation +++/+++
+f970r L05 8 633 437 / f974v L07 terme ++/++
+f971r L08 6 116 1175 633 / f975 L17 éviter +++/+++
+f971r L08 13 1175 200 1041 461 / f975 L17 vinssent ++++/++++
+f970v L02 9 1041 3 / f974v L17 s'est ++/++
+f972r L01 2 200 1009 747 / f976 L04 n'aurait +++/-++
+f970r L05 7 1009 / f974v L07 au +/+
+f970v L07 14 450 800 977 17 / f975 L02 imaginé ++++/++++
+f884 L02 1 800 / f884 T02 à +
+f971v L04 11 17 / f975v L09 ne +/+
+f973r L01 3 900 / f976v L14 ment +/+
+f972v L01 5 633 606 707 / f976v L01 termes +++/-++
+f973r L01 10 751 467 525 1101 730 707 / f976v L14 j'apprends ++++++/-+++++
+f972v L07 3 751 84 / f976v L06 j'en ++/++
+f971v L12 7 419 758 / f976 L01 hier ++/++
+f973r L01 4 45 / f976v L14 du +/-
+f884 L01 3 45 930 / f884 T01 duc ++
+f884 L09 11 894 / f884 T09 si +
+26 selected controls, 360 joint splits
+Change ([821, 693, 150], 'floret') to ([891, 693, 150], 'floret') 1440 splits, 693 [('e',), ('lore',), ('ore',), ('re',)]
+Change ([450, 800, 977, 17], 'imagine') to ([450, 800, 977, 12], 'imagine') 1080 splits, 977 [('g',), ('gi',), ('gin',)]
+Change ([17], 'ne') to None 1080 splits, 977 [('g',), ('gi',), ('gin',)]
+Change ([718, 454], 'selon') to None 34560 splits, 454 [('l',), ('lo',), ('lon',), ('long',), ('longa',), ('longat',), ('longati',), ('longatio',), ('o',), ('ol',), ('olo',), ('olon',), ('olong',), ('olonga',), ('olongat',), ('olongati',), ('olongatio',), ('r',), ('ro',), ('rol',), ('rolo',), ('rolon',), ('rolong',), ('rolonga',), ('rolongat',), ('rolongati',), ('rolongatio',)]
+f971v L12 11 1064 / f976 L01 heures +/+
+f970v L07 12 904 / f975 L02 un moyen +/+
+f973r L01 9 811 / f976v L14 courrier +/+
+f971r L08 1 453 / f975 L16 autrichiens +/+
+f884 L03 3 996 / f884 T03 dit +
+f973r L02 7 996 / f976v L15 dit +/+
+f971v L10 4 30 / f975v L17 avoir +/+
+f971v L10 5 1048 / f975v L17 rien +/+
+f972r L09 3 140 / f976 L13 empêcher ou faciliter +/+
+f884 L01 2 302 / f884 T01 le +
+f884 L05 8 264 / f884 T05 que +
+f972r L06 11 735 / f976 L10 j'ai +/+
+f971r L08 4 56 / f975 L17 fait +/+
+120 [1064, 904, 811, 453] [['heures'], ['un'], ['courrier'], ['autrichiens']]
+131 [302, 505, 1041, 1102, 740, 454, 264, 735, 56] [['le'], ['?'], ['s'], ['ti'], ['l'], ['lon'], ['que'], ['iai'], ['fait']]
+143 [996, 200, 30, 1048, 140, 751] [['dit'], ['n'], ['avoir'], ['rien'], ['ou'], ['i']]
+247 [693, 977, 900] [['re'], ['gi'], ['ment']]
+248 and 250 A/B ([377], [977]) ([765], [785])
+251 [930, 28, 751, 659, 707, 894, 758] [['c'], ['?'], ['i'], ['r', 'ra'], ['s'], ['si'], ['er', 'ier', 'r']]
+f971v L13 14 878 796 264 664 / f976 L03 a dit qu'ici ++++/++++
+878: end of pencil note:  « a »/« af ».
+f970v L07 7 771 839 / f975 L01 avait pensé ++/++
+f970v L04 10 307 / f974v L19 le Rhin +/+
+f971r L02 11 307 / f975 L11 le combat +/+
+53 307 as PERSONNE with 307=LE: impossible
+f969v L12 1 808 150 / f974v L01 tort ++/-+
+808 + T = TORT (assuming 808, not 404/804): [('tor',)]
+f970v L04 4 363 740 13 / f974v L19 allait +++/+++
+f970v L12 13 363 89 298 / f975 L08 allait +++/-+-
+f969v L04 7 89 101 / f974 L12 la paix ++/++
+f884 L09 6 101 / f884 T09 paix +
+f973r L02 12 740 319 621 806 1102 245 / f976v L16 l'armistice ++++++/++++++
+f969v L05 7 1151 1102 943 84 370 444 / f974 L13 continentale ++++++/+-++++
+f971r L03 9 574 844 1141 / f975 L12 détruire +++/+++
+f971r L12 5 574 / f975v L02 de +/+
+CONSTRUIT 4175 [('con', 't', 'it', 'ruire'), ('con', 'tr', 'it', 'uire'), ('con', 'tru', 'it', 'ire'), ('con', 'trui', 'it', 're'), ('con', 'truir', 'it', 'e'), ('cont', 't', 'it', 'ruire'), ('cont', 'tr', 'it', 'uire'), ('cont', 'tru', 'it', 'ire'), ('cont', 'trui', 'it', 're'), ('cont', 'truir', 'it', 'e')]
+Dictionary check {'patterns': ['[a-z]+(?:s)(?:ti)(?:l)(?:lon)', '(?:c)[a-z]+(?:i)(?:r|ra)(?:s)(?:si)(?:er|ier|r)'], 'lists': [[[['castillon', 'chastillon', 'postillon'], []], [[[], ['construit', 'contoit'], ['construire'], [['construit', 'construire', 'con', 'tru', 'it', 'ire', 's']]], [[], ['conduit', 'construit', 'contoit', 'conuioit'], ['conduire', 'coniure', 'construire', 'contre', 'contree'], [['conduit', 'conduire', 'con', 'u', 'it', 'ire', 'd'], ['construit', 'construire', 'con', 'tru', 'it', 'ire', 's'], ['construit', 'construire', 'cont', 'ru', 'it', 'ire', 's']]]]], [[['croustillon', 'postillon'], ['cuirassier']], [[['contrit'], ['contrit'], ['construire'], []], [['contrit'], ['conduit', 'contrit'], ['conduire', 'confire', 'congre', 'construire', 'contre', 'contree'], [['conduit', 'conduire', 'con', 'u', 'it', 'ire', 'd'], ['contrit', 'contre', 'con', 'r', 'it', 'e', 't']]]]]], 'short': [1, ['interroge'], [['interroge', 'intendant', 'inte']]], 'no elision': [2, ['forge', 'interroge'], [['forge', 'fondant', 'fo'], ['interroge', 'intendant', 'inte']]], 'no infinitive': [1, ['interroge'], [['interroge', 'intendant', 'inte']]], 'consensus': [22, ['abrege', 'afflige', 'allonge', 'assiege', 'echange', 'engage', 'enrage', 'etrange', 'interroge'], []], 'longer': [1, ['interroge'], [['interroge', 'intendant', 'inte']]]}
+Commune name check {'TON[A-Z]+RE': [1, [['Tonnerre', '89']]], 'TORN[A-Z]+RE': [0, []], '[A-Z]{1,4}N[A-Z]{1,4}RE': [84, [['Beneuvre', '21'], ['Denèvre', '70'], ['Montdoré', '70'], ['Saint-Moré', '89'], ['Saint-Père', '89'], ['Tonnerre', '89'], ['Vannaire', '21'], ['Venère', '70']]], '[A-Z]{1,4}OUL': [4, [['Lercoul', '09'], ['Risoul', '05'], ['Toul', '54'], ['Vesoul', '70']]], 'VARC[A-Z]*': [1, [['Varces-Allières-et-Risset', '38']]], 'CHAUMO[A-Z]{1,4}': [9, [['Chaumont', '18'], ['Chaumont', '52'], ['Chaumont', '61'], ['Chaumont', '74'], ['Chaumont', '89'], ['Chaumontel', '95'], ['Chaumot', '58'], ['Chaumot', '89'], ['Chaumousey', '88']]]}
