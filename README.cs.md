@@ -2,7 +2,7 @@
 
 [English](README.md) · [Původní publikace](README.md#original-publications)
 
-Jmenuji se Ondřej Kunc. S pomocí AI luštím historické šifry. U každé zprávy najdete prameny, postup a kód, se kterým můžete výsledky zkontrolovat.
+Repozitář obsahuje výsledky luštění historických šifer z let 1814 až 1944 s využitím AI. U každého projektu jsou odkazy na prameny, přepisy, úplné nebo částečné rozluštění zpráv, popis postupu a kód pro ověření výsledků. Nejistá čtení jsou vyznačena.
 
 ## Telegram č. 91 · Bratislava, 16. prosince 1944
 

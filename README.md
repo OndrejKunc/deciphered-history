@@ -2,9 +2,7 @@
 
 [Česky](README.cs.md) · [Reproduce the results](#reproduce-the-results) · [Original publications](#original-publications)
 
-A minister writes to Napoleon about dinner invitations. Halfway through a line, he switches to numbers. Ninety years later, a police telegram ends with a word we can translate, *“I request”*, followed by three numbers we still cannot read.
-
-I’m Ondřej Kunc. I use AI to investigate historical ciphers and publish the evidence behind each reading. Here you can read the documents, see which words remain uncertain and run the checks yourself.
+This repository documents AI-assisted work on historical ciphers from 1814 to 1944. Each project includes source references, transcriptions, full or partial decipherments, a description of the method and code for verifying the results. Uncertain readings are marked.
 
 ## Telegram 91 · Bratislava, 16 December 1944
 
