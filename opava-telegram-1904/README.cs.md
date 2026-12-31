@@ -10,10 +10,10 @@ Myslím, že telegram mohl ohlašovat cestu **prince Fridricha Augusta s dětmi 
 
 | Míra jistoty | Co lze říct |
 | --- | --- |
-| **Přímo na listině** | Telegram je ze 7. července. Na rubu je poznámka o vyřízení z 9. července. Čtyři německá slova jsou napsaná přímo mezi čísly. |
+| **Přímo na listině** | Telegram je ze 7. července. Na rubu je poznámka o vyřízení z 9. července. Mezi čísly jsou čtyři německá slova. |
 | **Dobře doloženo v tisku** | Princ cestoval s pěti dětmi do Tater. Ostravský deník uvádí odjezd z Bohumína přes Vrútky v 1.15 ráno. |
-| **Nejsilnější hypotéza o telegramu** | Zpráva se týkala právě této cesty. Největší oporu mají v navrženém čtení zmínky o Sasku, dětech a Vrútkách. |
-| **Slabší odhad** | V telegramu mohlo stát *Tatra-Füred*. Ještě méně jistá je zmínka o osmi lidech v doprovodu. |
+| **Nejsilnější hypotéza o telegramu** | Zpráva mohla ohlašovat princovu cestu. Ze zvažovaných slov obstály nejlépe *Sachsen* (Sasko), *Kinder* (děti) a *Ruttka* (Vrútky). |
+| **Méně jisté** | Přesné znění titulu, název lázní v telegramu a zmínka o osmi lidech v doprovodu. |
 | **Neznámé** | Co přesně zemský prezident od policie žádal. |
 
 [Proč právě tato slova?](#proč-právě-tato-slova) · [Odkud se vzalo číslo osm?](#odkud-se-vzalo-číslo-osm) · [Jak si ověřit prameny](#jak-si-ověřit-prameny)
@@ -44,26 +44,48 @@ V překladu jsou dnešní názvy míst. V originále stojí *Oderberg*, [*Ruttka
 
 ## Proč právě tato slova?
 
-**Nejdřív přišla stopa z novin.** Když AI posuzovala, jestli se do telegramu hodí zmínka o saském princi a jeho dětech, už o jejich cestě věděla. Shodu s týmž článkem proto nemohu počítat jako druhé, nezávislé potvrzení.
+Ostravské noviny píší, že princ cestoval „s rodinou“ (*mit Familie*). V návrhu čtení telegramu je ale slovo „děti“ (*Kinder*). **Proč zrovna „děti“, když „rodina“ dává stejný smysl?**
 
-| Navržené čtení | Odkud se vzalo | Jakou má oporu |
-| --- | --- | --- |
-| *Kronprinz von Sachsen* (saský korunní princ) | Ostravský deník označuje cestujícího právě těmito slovy. | Nejlépe vychází *Sachsen*. Celý titul je méně jistý. Jméno Fridrich August pochází z dalších novin. |
-| *Kinder* (děti) | Ostravská zpráva říká jen „s rodinou“. Zpráva z Popradu výslovně zmiňuje pět dětí. | Slovo *Kinder* patří k nejsilnějším návrhům. Zda telegram uváděl i počet dětí, zůstává otevřené. |
-| *Ruttka* (Vrútky) | V ostravské zprávě je přímo uvedeno *via Ruttka*. | Vrútky mají v návrhu větší oporu než název cílových lázní. Bohumín a čas 1.15 jsou údaje z novin. |
-| *Tatra-Füred* (Starý Smokovec) | Dobové listy spojují názvy *Schmecks* a *Tátra-Füred*. | Cíl skutečné cesty je dobře doložený. V telegramu připadá v úvahu víc místních názvů, takže přesné slovo je nejisté. |
+Na [originálu telegramu](https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=51) je vidět, že se některá trojčíslí opakují. Rozbor vychází z předpokladu, že pokaždé znamenají totéž. Slovo, které se dobře hodí na jedno místo, tak může být v rozporu s tím, co má stát o několik řádků dál.
+
+Pro pasáž o rodině bylo ve výběru 26 výrazů. Ve všech verzích, které prošly kontrolou, stálo na tomto místě **jediné z těch 26 slov, *Kinder*.** Kolik dětí s princem cestovalo, říkají až noviny.
 
 ### Co ukázalo srovnání
 
-Na různých místech telegramu se opakují stejná trojčíslí. AI proto kontrolovala, jestli si navržená slova na těchto místech neodporují. Z možností v pěti předem sestavených seznamech slov zůstalo **20 různých kombinací**. Všech dvacet obsahovalo *Sachsen*, *Kinder* a *Ruttka*. Odtud pochází větší důvěra právě v tato tři slova.
+Podobně dopadlo srovnání míst na trase. Ze 34 názvů zůstal jediný, *Ruttka* (Vrútky). U cíle cesty zbylo pět možností.
 
-Výsledek závisí na tom, která slova se vůbec dostala do výběru. Některé části byly také dané předem, například slovo *von*. Z výsledku tedy nelze vyvodit, že se podařilo potvrdit celý titul, ani přiřadit jednotlivým slovům procenta jistoty.
+| Část zprávy | Na začátku | Po kontrole | Která slova obstála |
+| --- | ---: | ---: | --- |
+| Titul | 28 | 4 | Mimo jiné *Kronprinz* (korunní princ) a *Kronprinzessin* (korunní princezna) |
+| Jméno nebo země původu | 31 | **1** | *Sachsen* (Sasko) |
+| Rodina a další výrazy pro srovnání | 26 | **1** | *Kinder* (děti) |
+| Místo na trase | 34 | **1** | *Ruttka* (Vrútky) |
+| Cíl cesty | 31 | 5 | Mimo jiné *Tatra-Füred* (Starý Smokovec) |
 
-K porovnání posloužil také [telegram z roku 1915](https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=53) o návštěvě německého císaře v Těšíně. Na jeho [rubu](https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=54) se dochoval německý přepis. Zprávy dělí jedenáct let a každou odeslal jiný úřad. **I bez mladšího telegramu zůstalo v tomto srovnání stejných 20 kombinací.** O tom, která z nich je správná, tedy mladší listina nerozhodla.
+U titulu prošel jak **korunní princ**, tak **korunní princezna**. V tomhle případě rozhoduje [ostravský deník](https://kramerius.msvk.cz/search/api/client/v7.0/items/uuid:4d963475-55d2-11e4-9db2-001b63bd97ba/image). V první zprávě pod *Tagesneuigkeiten* stojí *Der Kronprinz von Sachsen*.
+
+Ke každé ze čtyř podob titulu se hodilo všech pět zápisů cíle. To dává **4 × 5 = 20 kombinací**. Některé se liší jen pravopisem nebo gramatickým tvarem. Ve všech dvaceti se shodují **Sasko, děti a Vrútky**.
+
+### Co z toho lze vyvodit?
+
+U tří údajů tedy existuje konkrétní důvod dát jednomu výrazu přednost před ostatními. Jak pravděpodobná by byla taková shoda čistě náhodou, srovnání neříká. Seznamy vznikly až po nálezu zprávy o princově cestě. Předem se také počítalo s určitým pořadím slov a s tím, že za titulem stojí *von*. Pokud se telegram týkal úplně jiné události, její popis se do výběru vůbec nemusel dostat.
+
+Za výsledek proto považuji **návrh částečného čtení telegramu**. Největší váhu má pro mě souběh tří údajů, které odpovídají cestě doložené přesně v den vyřízení zprávy.
+
+<details>
+<summary>Co změnilo přísnější srovnání a druhý telegram z roku 1915?</summary>
+
+Tabulka ukazuje volnější ze dvou zveřejněných srovnání. Při přísnějším posouzení stejných seznamů zbyly jen dvě kombinace. Lišily se už pouze cílem cesty. V obou zůstaly Sasko, děti a Vrútky.
+
+Zemský archiv vystavil také [telegram z roku 1915](https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=53) o návštěvě německého císaře v Těšíně. Na jeho [rubu](https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=54) se dochoval německý přepis. Nabízelo se tedy srovnání s dobovým textem, jehož obsah je známý.
+
+Po vynechání mladšího telegramu vyšly přesně stejné výsledky, dvacet možností v jednom případě a dvě ve druhém. Zveřejněné srovnání proto neposkytuje další nezávislé potvrzení z roku 1915.
+
+</details>
 
 ### Co znamená 30 z 52
 
-V [přehledu celé zprávy](data/reading.tsv) připadá **30 z 52 trojčíslí** na šest navržených slov z tabulky. Do těch třiceti se počítá i nejisté *Tatra-Füred*. Dalších šest pozic má předběžný výklad a šestnáct zůstává otevřených. Číslo 30 tedy vyjadřuje rozsah návrhu. Kolik z těchto pozic je skutečně přečteno správně, zatím nelze říct.
+V [přehledu celé zprávy](data/reading.tsv) zabírá šest navržených slov (*Kronprinz von Sachsen*, *Kinder*, *Ruttka* a *Tatra-Füred*) dohromady **30 z 52 trojčíslí**. Do třiceti se počítá i nejistý cíl cesty. Dalších šest míst má předběžný výklad a šestnáct zůstává otevřených. Počet správně přečtených míst zatím určit nelze.
 
 ## Odkud se vzalo číslo osm?
 
