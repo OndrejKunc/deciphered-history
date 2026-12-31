@@ -50,13 +50,9 @@ V překladu jsou dnešní názvy míst. V originále stojí *Oderberg*, [*Ruttka
 
 Z novin se dá zjistit, kdo jel toho rána z Bohumína. Jak ale poznat, jestli se o něm psalo i v telegramu?
 
-Představte si pro srovnání, že v rodinném deníku najdete větu „Anna odjela vlakem v sobotu ráno“. Ve starém jízdním řádu jsou na té trati tři spoje. První jezdil jen v pátek, druhý v sobotu večer a třetí v sobotu ráno.
-
-První dva můžete vyloučit. O třetím se dá říct, že **jako jediný z těch tří odpovídá zápisu v deníku**. Jestli jím Anna skutečně jela, je další otázka. Mohla jet třeba zvláštním vlakem, který v jízdním řádu chyběl.
-
 ### Co se vlastně porovnávalo?
 
-U telegramu hrály roli jízdního řádu seznamy slov. AI je sestavila až po nálezu článku v novinách. Každý seznam nabízel možné odpovědi na jednu otázku. Jaký titul měl cestující? Odkud byl? Kdo jel s ním? Kudy jel? Kam měl namířeno?
+Po nálezu novinové zprávy sestavila AI pět seznamů slov. Každý nabízel možné odpovědi na jednu otázku. Jaký titul měl cestující? Odkud byl? Kdo jel s ním? Kudy jel? Kam měl namířeno?
 
 Na [originálu telegramu](https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=51) se některá trojčíslí opakují. Rozbor vychází z předpokladu, že stejné trojčíslí má v celé zprávě stejný význam. Kdyby například jedno trojčíslí muselo v titulu znamenat něco jiného než v názvu místa, byl by to rozpor.
 
@@ -84,7 +80,7 @@ Srovnání samo nerozhodlo, jestli se psalo o korunním princi, nebo o korunní 
 
 U rodiny je to naopak. [Ostravský deník](https://kramerius.msvk.cz/search/api/client/v7.0/items/uuid:4d963475-55d2-11e4-9db2-001b63bd97ba/image) píše jen „s rodinou“. Z 26 zvažovaných výrazů odpovídalo telegramu za uvedených předpokladů pouze *Kinder* (děti). Že s princem skutečně jely, dokládá [zpráva z Popradu](https://epa.oszk.hu/05500/05563/00214/pdf/EPA05563_debreczeni_fuggetlen_ujsag_1904_190.pdf#page=1). Z ní také pochází údaj, že jich bylo pět.
 
-Stejně jako u příkladu s vlaky záleží na tom, co se do výběru vůbec dostalo. Při výběru slov už byla známá princova cesta. Předem se také počítalo s určitým pořadím slov a se slovem *von* za titulem. Pokud se telegram týkal jiné události, potřebná slova mohla na seznamech chybět úplně.
+Výsledek závisí na výběru slov. Když seznamy vznikaly, princova cesta už byla známá. Předem se také počítalo s určitým pořadím slov a se slovem *von* za titulem. Pokud se telegram týkal jiné události, potřebná slova mohla na seznamech chybět úplně.
 
 Proto mluvím o **návrhu částečného čtení**. Tři konkrétní údaje odpovídají cestě doložené právě v den vyřízení telegramu. Jak často by podobná shoda vznikla náhodou, z tohoto porovnání určit nelze.
 
