@@ -22,12 +22,12 @@ The [13 July report](https://sbc.org.pl/Content/969395/PDF/MH-IV13294-1904-0084.
 
 ## What could the police have been asked to do?
 
-The [1915 transcript](data/comparison.txt) comes with a [German reading](RESULTS.md#1-start-with-the-documents) that includes *Verdächtige Personen überwachen und von Reise zurückhalten*. Can we transfer the verb *überwachen* to 1904?
+The [1915 transcript](data/comparison.txt) comes with a [German reading](RESULTS.md#1-start-with-the-documents) that includes *Verdächtige Personen überwachen und von Reise zurückhalten*. Can the verb *überwachen* be transferred to 1904?
 
 The [word order test](src/word_order.py) uses the existing manual transcription. No fresh photograph was available to recheck the 1915 numbers. The argument assumes the recorded word order, a fixed meaning for each group, a nonempty fragment of one word per group, no padding and identical encoding of both occurrences of *und*. It requires no identification of the 1904 traveller.
 
 1. No adjacent pair repeats in the 28 groups. Each *und* must therefore be a single repeated group.
-2. After the second *und* we need at least three groups for *von Reise zurückhalten*. This eliminates `193` and `765`, whose second occurrences are at positions 26 and 27.
+2. After the second *und*, *von Reise zurückhalten* requires at least three groups. This eliminates `193` and `765`, whose second occurrences are at positions 26 and 27.
 3. The two occurrences of `607` leave six intervening groups for seven words. Joining *gleichen Tags* as *gleichentags* would force one group per word and make `765` stand for *gleichentags*. It recurs in the tail where that word cannot fit.
 4. Only `488` at positions 12 and 24 remains. Group `779` immediately before the second *und* must end *überwachen*. Adding `607` = EN makes `779` the entire verb in all eight local variants tested. The first three steps leave *reist* and *Reise* distinct. The [full alignment](RESULTS.md#1-start-with-the-documents) still needs a shared form.
 

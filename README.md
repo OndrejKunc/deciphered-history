@@ -29,7 +29,7 @@ In a letter to Napoleon, French foreign minister Armand de Caulaincourt switches
 
 Who was travelling through Silesia? A note on the back of the telegram led to a newspaper report about the Saxon crown prince and his children. The proposed reading fits parts of the route. The final request to the police remains a mystery.
 
-[Explore the hypothesis](opava-telegram-1904/) · [Compare two readings of the same numbers](opava-telegram-1904/PERSONEN.md) · [Inspect all 52 groups](opava-telegram-1904/data/reading.tsv)
+[Explore the hypothesis](opava-telegram-1904/) · [Česky](opava-telegram-1904/README.cs.md) · [Compare two readings of the same numbers](opava-telegram-1904/PERSONEN.md) · [Inspect all 52 groups](opava-telegram-1904/data/reading.tsv)
 
 ## An order to withdraw a diplomatic passport · Bern, 7 August 1944
 

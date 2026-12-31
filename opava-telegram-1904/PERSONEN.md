@@ -59,7 +59,7 @@ These deductions depend on the exact gloss. Inserting a hypothetical *zu* before
 
 In 1904 the three numbers occur in a different order, `836 607 679`. The [second test](src/entourage.py) tries this order against continuous passages of Austrian ministerial records. It leaves both outer edges open, allowing a match inside a word. At each internal group boundary it tries a space and no space. It does not require the surrounding sentence, a numeral, *Gefolge*, the marks on the photograph or an initial G.
 
-The proposed *Sachsen* at groups 10–14 gives `607 = EN` and `904 = S` in both possible divisions. The proposed *Kronprinz* at groups 1–8 likewise yields `909 = N`, `897 = P` and `586 = R`. The table shows what happens as we rule out a second code for each of those single letters anywhere in the 1915 window. For instance, *p · er · son · en* would need another P at `957`.
+The proposed *Sachsen* at groups 10–14 gives `607 = EN` and `904 = S` in both possible divisions. The proposed *Kronprinz* at groups 1–8 likewise yields `909 = N`, `897 = P` and `586 = R`. The table shows what happens when the test rules out a second code for each of those single letters anywhere in the 1915 window. For instance, *p · er · son · en* would need another P at `957`.
 
 | Letters restricted to a single code, given EN | Possible triples | Triples found in the sample |
 |---|---:|---:|

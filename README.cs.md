@@ -18,9 +18,9 @@ Proč dvě zprávy zmiňují pomstu za zavraždění prezidenta Jozefa Tisa, kdy
 
 ## Policejní telegram z Opavy · 7. července 1904
 
-Poznámka na rubu telegramu pomohla najít novinovou zprávu o cestě saského korunního prince s dětmi. Této hypotéze odpovídají některé části šifry. Co přesně měla policie udělat, stále nevíme.
+Ve čtvrt na dvě ráno odjel z Bohumína saský korunní princ s rodinou. Téhož dne úředník na rub telegramu poznamenal, že policie splnila příkaz. Části zprávy odpovídají cestě prince do Tater. Co přesně měla policie udělat, zůstává záhadou.
 
-[Rekonstrukce v angličtině](opava-telegram-1904/) · [Dvě možná čtení týchž čísel](opava-telegram-1904/PERSONEN.md) · [Přepis](opava-telegram-1904/data/reading.tsv)
+[Český rozbor](opava-telegram-1904/README.cs.md) · [Rekonstrukce v angličtině](opava-telegram-1904/) · [Dvě možná čtení týchž čísel](opava-telegram-1904/PERSONEN.md) · [Přepis](opava-telegram-1904/data/reading.tsv)
 
 ## Dopis Napoleonovi · 25. února 1814
 

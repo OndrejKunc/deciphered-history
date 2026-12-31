@@ -1,5 +1,7 @@
 # The 1904 Opava telegram
 
+[Česky](README.cs.md)
+
 **A police telegram, a newspaper report and a possible journey to the High Tatras.**
 
 On 7 July 1904, the Silesian provincial president sent the police in Moravian Ostrava a telegram containing 52 groups of three digits. Four German words were left in plain sight. The last was *ersuche*, “I request.” The police recorded that they had acted on 9 July. What did they do?
@@ -22,7 +24,7 @@ A separate test places the end of *überwachen* (“to watch”) at group `779` 
 
 ## A clue on the back
 
-The date on the back of the telegram gives us a day to check. On **9 July**, the [Ostrauer Tagblatt, p. 2](https://www.digitalniknihovna.cz/svkos/view/uuid:4d963475-55d2-11e4-9db2-001b63bd97ba) reported that the Saxon crown prince had left Oderberg with his family and entourage at 1:15 that morning, travelling via Ruttka to Schmecks. A [second report on 13 July](https://sbc.org.pl/Content/969395/PDF/MH-IV13294-1904-0084.pdf#page=3) identifies the five children and gives another name for Schmecks, **Tatra-Füred**.
+The date on the back of the telegram pointed to a particular issue of the local newspaper. On **9 July**, the [Ostrauer Tagblatt, p. 2](https://www.digitalniknihovna.cz/svkos/view/uuid:4d963475-55d2-11e4-9db2-001b63bd97ba) reported that the Saxon crown prince had left Oderberg with his family and entourage at 1:15 that morning, travelling via Ruttka to Schmecks. A [second report on 13 July](https://sbc.org.pl/Content/969395/PDF/MH-IV13294-1904-0084.pdf#page=3) identifies the five children and gives another name for Schmecks, **Tatra-Füred**.
 
 The newspaper supplies the departure time and station. The numbers alone have yet to yield either detail.
 
@@ -50,7 +52,7 @@ There is a catch. With the word boundaries used in this test, the title and rout
 
 The press favours **Tatra-Füred**. The seven groups also fit *Tatralomnic* and, with selective accent removal, *Tatraháza*. [The spelling matters](UPDATE.md#which-resort).
 
-A search over five hand-picked word lists left 20 combinations. All included *Sachsen*, *Kinder* and *Ruttka*. The same 20 survived when we removed the 1915 comparison and kept the word positions and *von* fixed. The search tests the proposed interpretation within those limits. It cannot give us a probability that the reconstruction is correct.
+A search over five hand-picked word lists left 20 combinations. All included *Sachsen*, *Kinder* and *Ruttka*. With the word positions and *von* fixed, the same 20 survived even without the 1915 comparison. The search tests the proposed interpretation within those limits. It cannot establish how likely the reconstruction is to be correct.
 
 The ending is even less constrained. Each of `016 546 475` occurs once. A request for a report and a request for discreet observation both fit. **The police instruction remains unknown.**
 
